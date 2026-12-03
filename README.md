@@ -92,6 +92,8 @@ drawing is neat and accurate.
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+
+<img width="692" height="433" alt="Screenshot 2026-12-01 215306" src="https://github.com/user-attachments/assets/a9058b15-30e1-4bab-927e-84a419a136c6" />
 <img width="723" height="511" alt="Screenshot 2026-12-03 094641" src="https://github.com/user-attachments/assets/8b73def6-5beb-4f57-825b-d2e8a7da99e6" />
 
 ## RESULT: 
